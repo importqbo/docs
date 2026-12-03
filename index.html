@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Invoice Sync</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><a href="index.html">Home</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a></nav>
+<h1>Invoice Sync</h1>
+<p class="muted">A private QuickBooks Online integration. Not available to the public.</p>
+
+<p>Invoice Sync is a small internal tool that imports one company's monthly customer invoices into its own
+QuickBooks Online company and records the matching bank deposits as payments against those invoices.
+It replaces manual spreadsheet uploads for the company's accounting staff.</p>
+
+<h2>How it works</h2>
+<ul>
+  <li>It runs on a company computer, started by an authorized member of the accounting team. It is not a hosted web service.</li>
+  <li>It connects to QuickBooks Online through Intuit's standard OAuth 2.0 sign-in; the person connecting chooses the company and approves access.</li>
+  <li>Before anything is created in QuickBooks, it produces a preview for review. Nothing is posted until the user approves.</li>
+  <li>Every run can be undone: the tool removes only the records it created in that run.</li>
+</ul>
+
+<h2>Connect, disconnect, reconnect</h2>
+<ul>
+  <li><strong>Connect / reconnect:</strong> run the tool's connect command and approve access on Intuit's sign-in page.</li>
+  <li><strong>Disconnect:</strong> run the tool's disconnect command, or remove the app from QuickBooks under <em>Settings &rarr; Apps</em>. Either way, access is revoked at Intuit and the saved connection is deleted.</li>
+</ul>
+
+<footer class="muted">Contact: <a href="mailto:importqbo@gmail.com">importqbo@gmail.com</a> &middot; <a href="privacy.html">Privacy policy</a> &middot; <a href="terms.html">Terms of use</a></footer>
+</body>
+</html>
